@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Revanko™ Nexus</title>
+  <style>
+    body {margin: 0;font-family: 'Segoe UI', Tahoma, sans-serif;background: linear-gradient(135deg, #0b0b14, #1a0f2f);color: #e5e5f0;}
+    header {background: rgba(10, 10, 20, 0.85);padding: 20px 40px;display: flex;justify-content: space-between;align-items: center;position: sticky;top: 0;z-index: 1000;backdrop-filter: blur(8px);}
+    header h1 {color: #ff2ea3;font-size: 28px;margin: 0;font-weight: bold;letter-spacing: 2px;}
+    nav a {margin-left: 20px;text-decoration: none;color: #cbd5ff;font-weight: 500;transition: color 0.3s;}
+    nav a:hover {color: #ff2ea3;}
+    section {padding: 80px 10% 60px;border-bottom: 1px solid rgba(255,255,255,0.1);}
+    h2 {font-size: 32px;color: #ff2ea3;margin-bottom: 20px;}
+    .hero {text-align: center;padding: 120px 10%;background: linear-gradient(135deg, #121227, #1a0f2f);}
+    .hero h1 {font-size: 52px;margin-bottom: 20px;color: #ff2ea3;}
+    .hero p {font-size: 20px;color: #cbd5ff;}
+    .grid {display: grid;grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));gap: 24px;}
+    .card {background: rgba(255,255,255,0.05);padding: 20px;border-radius: 16px;box-shadow: 0 0 12px rgba(0,0,0,0.4);transition: transform 0.3s;}
+    .card:hover {transform: translateY(-6px);}
+    .donate {text-align: center;padding: 60px 10%;}
+    .donate button {background: linear-gradient(90deg, #ff2ea3, #b13cff);border: none;padding: 16px 36px;border-radius: 32px;font-size: 20px;font-weight: bold;color: white;cursor: pointer;transition: opacity 0.3s;}
+    .donate button:hover {opacity: 0.8;}
+    footer {background: #0b0b14;text-align: center;padding: 30px;color: #666;font-size: 14px;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Revanko™ Nexus</h1>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#personagens">Personagens</a>
+      <a href="#skins">Skins</a>
+      <a href="#mapas">Mapas</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#doacao">Doação</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>CS Revanko™ Nexus</h1>
+    <p>O FPS mais picante das galáxias 🌌🩸 – onde estratégia, rivalidade e estilo se encontram.</p>
+  </section>
+
+  <section id="sobre">
+    <h2>Sobre o Projeto</h2>
+    <p>Revanko™ Nexus nasceu como um experimento sombrio no laboratório Nexus Black. Quatro cientistas fundiram DNA, radiação e tecnologia avançada, criando arenas de guerra e personagens lendários. Aqui, cada partida é mais que um jogo: é sobrevivência, rivalidade e estilo.</p>
+  </section>
+
+  <section id="personagens">
+    <h2>Personagens</h2>
+    <div class="grid">
+      <div class="card"><h3>Kaduzar 🐇</h3><p>O Coelho da Marca Feroz. Mestre do teletransporte e da vingança.</p></div>
+      <div class="card"><h3>Laika 🦊</h3><p>Raposa de Mil Mentiras. Clones ilusórios e provocações psicológicas.</p></div>
+      <div class="card"><h3>Lyria 🐺</h3><p>A loba que roeu as correntes. Visão da caça em plena escuridão.</p></div>
+      <div class="card"><h3>Krau 🦅</h3><p>O corvo do silêncio. Visão e rastreamento implacáveis.</p></div>
+    </div>
+  </section>
+
+  <section id="skins">
+    <h2>Skins</h2>
+    <div class="grid">
+      <div class="card"><h3>Karambit – Biofluxo</h3><p>Épico (Rosa) – Lâmina translúcida com líquido animado interno.</p></div>
+      <div class="card"><h3>Sniper – Olho do Nexus</h3><p>Lendário (Dourado) – Coronha com olho holográfico piscando.</p></div>
+      <div class="card"><h3>Luva – Teia Nexus</h3><p>Incomum (Azul) – Linhas brilhantes com reflexo vermelho.</p></div>
+    </div>
+  </section>
+
+  <section id="mapas">
+    <h2>Mapas</h2>
+    <p><strong>Mapa 1:</strong> Prisão Nexus (estilo Alcatraz).<br><strong>Mapa 2:</strong> Floresta Revanko (vilarejo + posto avançado).</p>
+  </section>
+
+  <section id="roadmap">
+    <h2>Roadmap</h2>
+    <ul>
+      <li><strong>Q1:</strong> Protótipo jogável (5x5, 2 mapas, armas básicas)</li>
+      <li><strong>Q2:</strong> Sistema de skins e frases Revanko™</li>
+      <li><strong>Q3:</strong> Mercado entre players + ranking Teg</li>
+      <li><strong>Q4:</strong> Eventos sazonais + novos modos</li>
+    </ul>
+  </section>
+
+  <section id="doacao" class="donate">
+    <h2>Apoie o Projeto</h2>
+    <p>Ajude o Revanko™ Nexus a crescer. Sua doação fortalece a comunidade e garante mais atualizações.</p>
+    <button onclick="window.location.href='https://ko-fi.com'">☕ Apoiar via Ko-fi</button>
+  </section>
+
+  <footer>
+    <p>Revanko™ Nexus © 2025 — Sistema Revanko™ | Criado por Kadú</p>
+  </footer>
+</body>
+</html>
